@@ -1,0 +1,6 @@
+World Atlas Static Dataset Attribution
+======================================
+- Coastlines, Country Borders, Populated Places, Rivers & Lakes: Natural Earth (https://www.naturalearthdata.com/) - Public Domain.
+- Country Metadata (demonyms, languages, currencies, borders, area): mledoze/countries (https://github.com/mledoze/countries) - ODbL / MIT.
+- Flags: SVG flags served via FlagCDN (https://flagcdn.com/) from public-domain national flag designs.
+- On-demand images & summaries: Wikipedia / Wikimedia Commons.

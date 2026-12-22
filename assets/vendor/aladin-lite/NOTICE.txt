@@ -1,0 +1,7 @@
+Aladin Lite 3.9.2-beta — CDS, Strasbourg astronomical data centre.
+Downloaded unchanged from https://cdn.jsdelivr.net/npm/aladin-lite@3.9.2-beta/dist/aladin.js
+Package: https://www.npmjs.com/package/aladin-lite/v/3.9.2-beta
+Corresponding source: https://github.com/cds-astro/aladin-lite/tree/9f4d8b3679fb433b3ffb01927fdc8abd2fb00f02
+Licence: LGPL-3.0-or-later. See LICENSE-LGPL-3.0.txt and LICENSE-GPL-3.0.txt.
+The dashboard imports this replaceable ES module at runtime. No modifications to Aladin were made.
+Users can replace aladin.js with a compatible build, including their own modified build.

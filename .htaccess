@@ -1,0 +1,21 @@
+DirectoryIndex index.php
+
+<IfModule mod_mime.c>
+    AddType application/manifest+json .webmanifest
+    AddType application/javascript .mjs
+</IfModule>
+
+<IfModule mod_headers.c>
+    # Override parent site Permissions-Policy so AR Camera & GPS Location work in this app/PWA
+    Header always unset Permissions-Policy
+    Header unset Permissions-Policy
+    Header always set Permissions-Policy "camera=(self), geolocation=(self), microphone=()"
+
+    # Prevent indexing of internal utility, test, diagnostic, and API endpoints
+    <FilesMatch "^(test_|check_|debug_|fix_|backfill_|force_|verify_|populate_|setup_|migrate_|direct_|diagnose_|parse_|run_|quick_test|compare_databases|update_database|status).*\.php$">
+        Header set X-Robots-Tag "noindex, nofollow"
+    </FilesMatch>
+    <FilesMatch "^(tmp_swpc|astronomers-telegram)\.html$">
+        Header set X-Robots-Tag "noindex, nofollow"
+    </FilesMatch>
+</IfModule>
